@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Hydrology Data Atlas</title>
+<meta name="description" content="Open datasets for catchment hydrology in India: rainfall, streamflow, groundwater, terrain, soil, geology, land cover and evaporation, with strengths, limitations, code and references.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.filters{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;margin-top:18px}
+@media(max-width:700px){.filters{grid-template-columns:1fr}}
+.hero input[type=search],.hero select{border-color:transparent}
+.hero .chips button{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .chips button[aria-pressed=true]{background:#fff;color:#0b4f6c;border-color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card .cat{font-size:13px;font-weight:600;color:var(--mute)}
+.card p{margin:0}
+dl.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:14px}
+dl.facts dt{color:var(--mute)}dl.facts dd{margin:0;font-weight:500}
+.card .use{background:var(--soft);border-radius:8px;padding:8px 10px;font-size:14px}
+.card details{border-top:1px solid var(--line);padding-top:6px}
+.card details summary{cursor:pointer;font-weight:600;font-size:14.5px;padding:4px 0}
+.card .sl p{font-size:14px;margin:4px 0}
+.cite{font:15px/1.45 "Times New Roman",Times,serif;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.wgtag{background:#e9f3ec;color:#2e6b45}
+:root[data-theme=dark] .wgtag{background:#1d3327;color:#9fd3b2}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+ <a class="brand" href="index.html">India Hydrology Data Atlas</a>
+ <nav><a href="index.html" aria-current="page">Datasets</a><a href="#about">About</a><a href="#cite">How to cite</a><a href="https://github.com/hpmadival/india-hydrology-data-atlas">GitHub</a></nav>
+</div></header>
+<div class="hero"><div class="in">
+ <h1>Open data for catchment hydrology in India</h1>
+ <p>Rainfall, streamflow, groundwater, terrain, soil, geology, land cover and evaporation. For each dataset you get its resolution, period and access, honest strengths and limitations, code for Python and Google Earth Engine, and the reference to cite.</p>
+ <div class="filters"><input type="search" id="q" placeholder="Search: rainfall, soil, 0.1°, Karnataka…" aria-label="Search">
+  <select id="acc" aria-label="Access"><option value="all">Any access</option><option value="free">Free download</option><option value="reg">Free after registration</option><option value="req">On request or view only</option></select>
+  <select id="sort" aria-label="Sort"><option value="cat">Sort by theme</option><option value="name">Sort by name</option><option value="start">Sort by start year</option><option value="res">Sort by finest grid</option></select></div>
+ <div class="chips" id="cats" style="margin-top:12px"></div>
+</div></div>
+
+<main class="wrap band">
+ <div class="sheet" style="margin-bottom:22px"><div class="bar"><h4>Period covered by each time-series dataset</h4><div class="tools"><button data-save="tl" data-name="dataset periods">PNG</button></div></div><div class="fig sm" id="tl"></div></div>
+ <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px"><span class="status" id="count" style="margin:0"></span><span class="btns" style="margin:0"><button class="sm" id="copyAll">Copy references shown</button><button class="sm" id="saveCSV">Download list (CSV)</button><span class="status" id="msg" style="margin:0"></span></span></div>
+ <div class="cards" id="grid"></div>
+
+ <section id="about" class="doc" style="margin-top:40px">
+  <h2>About this atlas</h2>
+  <p>The atlas does not host data; every card links to the original provider. Details were checked against the providers’ pages in November 2026, but periods and versions change, so check the source before downloading. “Free after registration” means no fee but an account is needed.</p>
+  <p>The <span class="tag wgtag">Western Ghats</span> tag marks datasets that are fine enough, or local enough, to be useful in the steep, rainy and small catchments of the Western Ghats. The code snippets show the first step only; file names follow the providers’ usual naming but may differ for your download.</p>
+  <p>Missing a dataset? <a href="https://github.com/hpmadival/india-hydrology-data-atlas/issues">Suggest it on GitHub</a>, or add an entry to <code>assets/datasets.js</code> and open a pull request.</p>
+  <h2 id="cite">How to cite</h2>
+  <pre><code>Madival, H. P. (2026). India Hydrology Data Atlas: a guide to open datasets for catchment hydrology in India. https://github.com/hpmadival/india-hydrology-data-atlas</code></pre>
+  <p>Please also cite each dataset you use with the reference on its card.</p>
+ </section>
+</main>
+<footer class="site"><div class="wrap"><span>India Hydrology Data Atlas · MIT licence · Harshit Prakash Madival</span><span><a href="https://github.com/hpmadival/india-hydrology-data-atlas">Source</a></span></div></footer>
+<script src="assets/common.js"></script>
+<script src="assets/datasets.js"></script>
+<script src="assets/atlas.js"></script>
+</body>
+</html>
