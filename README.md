@@ -2,15 +2,15 @@
 
 A searchable guide to **open datasets for catchment hydrology in India**. It covers rainfall, streamflow, groundwater, evaporation, terrain, soil, geology, land cover and tools.
 
-**Open it:** https://hpmadival.github.io/india-hydrology-data-atlas/
+**Open it:** https://hpmadival.github.io/India-Hydrology-Data-Atlas/
 
 Each dataset card gives:
 
-- the resolution, period, coverage, format and how to get the data
-- **strengths and limitations**, written for Indian and Western Ghats catchments
-- a tip on how the dataset helps a catchment study
-- starter code for **Python** and, where the data are hosted there, for **Google Earth Engine**
-- the reference to cite, with a copy button
+* the resolution, period, coverage, format and how to get the data
+* **strengths and limitations**, written for Indian and Western Ghats catchments
+* a tip on how the dataset helps a catchment study
+* starter code for **Python** and, where the data are hosted there, for **Google Earth Engine**
+* the reference to cite, with a copy button
 
 You can filter by theme, access type and the **Western Ghats** tag, sort by period or grid size, and download the whole list as a CSV.
 
@@ -22,12 +22,12 @@ All entries are in `assets/datasets.js`. Copy an entry, edit the fields (the com
 
 ## Files
 
-| File | What it is |
-|---|---|
-| `index.html` | The atlas page |
-| `assets/datasets.js` | The dataset list |
-| `assets/atlas.js` | Search, filters, cards and timeline |
-| `assets/common.js`, `assets/style.css` | Shared helpers and look (same as the other tools) |
+|File|What it is|
+|-|-|
+|`index.html`|The atlas page|
+|`assets/datasets.js`|The dataset list|
+|`assets/atlas.js`|Search, filters, cards and timeline|
+|`assets/common.js`, `assets/style.css`|Shared helpers and look (same as the other tools)|
 
 ## Publish on GitHub Pages
 
@@ -36,15 +36,16 @@ All entries are in `assets/datasets.js`. Copy an entry, edit the fields (the com
 
 ## How to cite
 
-> Madival, H. P. (2026). *India Hydrology Data Atlas: a guide to open datasets for catchment hydrology in India.* https://github.com/hpmadival/india-hydrology-data-atlas
+> Madival, H. P. (2026). \*India Hydrology Data Atlas: a guide to open datasets for catchment hydrology in India.\* https://github.com/hpmadival/india-hydrology-data-atlas
 
 Please also cite each dataset you use.
 
 ## Related tools
 
-- [Regionalisation Calculator](https://hpmadival.github.io/regionalisation-calculator/)
-- [Hydro Gap Fill](https://hpmadival.github.io/hydro-gap-fill/)
+* [Regionalisation Calculator](https://hpmadival.github.io/regionalisation-calculator/)
+* [Hydro Gap Fill](https://hpmadival.github.io/hydro-gap-fill/)
 
 ## Licence
 
 MIT © 2026 Harshit Prakash Madival
+
